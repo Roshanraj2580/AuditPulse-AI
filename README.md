@@ -5,6 +5,9 @@
 [![DuckDB](https://img.shields.io/badge/DuckDB-OLAP%20SQL-FFF000?style=flat&logo=duckdb&logoColor=black)](https://duckdb.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Isolation%20Forest-F7931E?style=flat&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![React](https://img.shields.io/badge/React-Vite%20%2B%20Tailwind-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?style=flat&logo=render&logoColor=black)](https://auditpulse-ai.onrender.com)
+
+**Live Demo:** https://auditpulse-ai.onrender.com *(Note: Render free-tier instances sleep after inactivity and take ~30–50s on first cold request.)*
 
 AuditPulse AI is a continuous internal audit and financial forensics platform built around Procure-to-Pay (P2P) and General Ledger (GL) workflows. It ingests multi-table ERP records into DuckDB, runs statistical and ML anomaly checks alongside deterministic internal-control rules, pairs them with BM25 policy retrieval over internal audit SOPs, and serves an interactive React dashboard plus an agentic Audit Copilot and ReportLab PDF briefing generator.
 
